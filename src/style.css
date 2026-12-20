@@ -1,0 +1,116 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #101827;
+  color: white;
+}
+
+.page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background:
+    radial-gradient(circle at top, #263d55, #101827 65%);
+}
+
+.panel {
+  width: 100%;
+  max-width: 460px;
+  padding: 38px;
+  border-radius: 25px;
+  background: #1c293b;
+  border: 1px solid #35445a;
+  box-shadow: 0 25px 70px #0008;
+  text-align: center;
+}
+
+.dice {
+  font-size: 55px;
+}
+
+.tag {
+  color: #43d9a3;
+  font-size: 12px;
+  letter-spacing: 3px;
+  font-weight: bold;
+}
+
+h1 {
+  font-size: 34px;
+  margin: 12px 0;
+}
+
+h1 span {
+  color: #43d9a3;
+}
+
+.intro {
+  color: #aab8ca;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+label {
+  display: block;
+  text-align: left;
+  margin-bottom: 9px;
+  font-weight: bold;
+}
+
+input {
+  width: 100%;
+  padding: 15px;
+  margin-bottom: 15px;
+  border: 1px solid #47576d;
+  border-radius: 12px;
+  background: #111d2d;
+  color: white;
+  font-size: 16px;
+}
+
+button {
+  width: 100%;
+  padding: 16px;
+  border: 0;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-bottom: 12px;
+}
+
+.primary {
+  background: #43d9a3;
+  color: #10251e;
+}
+
+.secondary {
+  background: #33465e;
+  color: white;
+}
+
+.separator {
+  color: #8292a8;
+  font-size: 11px;
+  letter-spacing: 2px;
+  margin: 22px 0;
+}
+
+.message {
+  color: #43d9a3;
+  font-weight: bold;
+}
+
+footer {
+  color: #8292a8;
+  font-size: 11px;
+  margin-top: 25px;
+  letter-spacing: 1px;
+}
